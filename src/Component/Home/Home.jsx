@@ -30,12 +30,12 @@ const HeroSection = () => {
     return () => scrollWrapper?.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const sentences = [
-  "Building Modern React Applications with Clean Code",
-  "Crafting Responsive & User-Centric Digital Experiences",
-  "Turning Complex Ideas into Simple User Interfaces",
-  "Creating Scalable Frontend Solutions with React.js",
-  "Exploring AI, Prompt Engineering & Modern Web Technologies"
+const sentences = [
+  "Building Modern & Responsive Web Applications",
+  "Crafting Clean & User-Centric Interfaces",
+  "Turning Ideas into Engaging Digital Experiences",
+  "Developing Scalable Frontend Solutions with React.js",
+  "Building with AI, Prompt Engineering & Modern Technologies"
 ];
 
   const [displayedText, setDisplayedText] = useState("");

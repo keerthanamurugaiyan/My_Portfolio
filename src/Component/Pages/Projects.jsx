@@ -4,6 +4,7 @@ import lending from '../../assets/lendwise.jpg';
 // import foodApplication from '../../assets/Food-Delivery.webp';
 import alwinDigital from '../../assets/alwin_digital.png';
 import investmentManagement from '../../assets/Investment_Management.png';
+import promptPilot from '../../assets/promptpilotImage.png';
 
 // const projects = [
 //   {
@@ -34,28 +35,28 @@ import investmentManagement from '../../assets/Investment_Management.png';
 
 
 const projects = [
-  {
-    title: "Investment & Referral Management System (Freelance)",
+  // {
+  //   title: "Investment & Referral Management System (Freelance)",
 
-    shortDesc:
-      "A role-based investment platform with customer, referral, payment verification, and payout management.",
+  //   shortDesc:
+  //     "A role-based investment platform with customer, referral, payment verification, and payout management.",
 
-    fullDesc:
-      "Currently developing an Investment & Referral Management System for an individual client using React.js. Built role-based dashboards for Admin, Staff, Agent, and Customer with investment, referral, payment, and payout management. Integrated REST APIs and reusable UI components while leveraging AI-assisted development.",
+  //   fullDesc:
+  //     "Currently developing an Investment & Referral Management System for an individual client using React.js. Built role-based dashboards for Admin, Staff, Agent, and Customer with investment, referral, payment, and payout management. Integrated REST APIs and reusable UI components while leveraging AI-assisted development.",
 
-    tech: [
-      "React.js",
-      "JavaScript",
-      "Redux Toolkit",
-      "Redux Saga",
-      "Tailwind CSS",
-      "REST APIs",
-      "Git"
-    ],
+  //   tech: [
+  //     "React.js",
+  //     "JavaScript",
+  //     "Redux Toolkit",
+  //     "Redux Saga",
+  //     "Tailwind CSS",
+  //     "REST APIs",
+  //     "Git"
+  //   ],
 
-    image: investmentManagement,
-    url: "#"
-  },
+  //   image: investmentManagement,
+  //   url: "#"
+  // },
 
   {
     title: "LendWise – Loan Management Web Application",
@@ -98,6 +99,30 @@ const projects = [
 
     image: alwinDigital,
     url: "https://allwindigital-vadapalani.web.app"
+  },
+
+  {
+    title: "PromptPilot AI – Intelligent Workflow Automation Platform",
+
+    shortDesc:
+      "An AI-powered workflow automation platform for generating and managing content using intelligent workflows.",
+
+    fullDesc:
+      "Developed an AI-powered workflow automation platform using React.js and Gemini AI, featuring automated content generation for emails, resumes, blogs, meeting summaries, and daily reports. Added workflow history, preview, download, and theme support with a responsive dashboard.",
+
+    tech: [
+      "React.js",
+      "JavaScript",
+      "Vite",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Gemini API",
+      "Firebase",
+      "LocalStorage"
+    ],
+
+    image: promptPilot,
+    url: "https://promptpilot-ai-7aa1e.web.app"
   }
 ];
 
